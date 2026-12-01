@@ -1,4 +1,4 @@
-# EnhancedBio Inc.
+# Enhancedbio
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-EnhancedBio Inc. develops novel therapeutic candidates, including PROTACs and lipid nanoparticle platforms, aiming to improve patient outcomes. Based in Seoul, Korea, the company focuses on innovative drug pipelines such as Borestrant, ER‑PROTAC, BTK‑PROTAC, Cavisiran, ENB401, ENB301, and EN‑LNP. EnhancedBio engages in research, development, and clinical advancement to address unmet medical needs.
+EnhancedBio is a South Korean biotechnology company focused on developing novel therapeutic modalities, including PROTACs and lipid nanoparticle delivery systems. The firm aims to contribute to better health outcomes by advancing innovative drug candidates such as Borestrant, ER‑PROTAC, BTK‑PROTAC, Cavisiran, ENB401, ENB301, and EN‑LNP. EnhancedBio operates from Seoul, Korea, and maintains a pipeline spanning oncology and other disease areas, with a commitment to scientific excellence and patient benefit.
 
-**Areas:** Biotechnology · Therapeutics · PROTAC · Nanoparticle · SouthKorea
+**Areas:** Biotechnology · South Korea · Therapeutics · PROTAC · Lipid Nanoparticle
 
-## EnhancedBio Inc. on APIs.io
+## Enhancedbio on APIs.io
 
-Everything profiled for EnhancedBio Inc. is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/enhancedbio/](https://apis.io/providers/enhancedbio/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Enhancedbio is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/enhancedbio/](https://apis.io/providers/enhancedbio/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
@@ -80,13 +80,13 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [EnhancedBio Inc. Domain Security](https://apis.io/security/enhancedbio/enhancedbio-domain-security/)
+- [Enhancedbio Domain Security](https://apis.io/security/enhancedbio/enhancedbio-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://enhancedbio.com)
+- [Website](https://www.enhancedbio.com)
 
 ## API Evangelist rating
 
@@ -140,7 +140,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for EnhancedBio Inc.: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Enhancedbio: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
